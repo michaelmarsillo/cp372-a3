@@ -29,7 +29,7 @@ n
 
 ## Algorithm
 
-Each path is split into two legs: `src -> SA -> gateway`. Two runs of Dijkstra solve this — one on the original graph from SA, one on the transposed graph from SA. Gateways are treated as sinks in both runs to enforce the policy. If equal-cost paths exist, all next hops are listed (e.g. `2,3`).
+Each path is split into two legs: `src -> SA -> gateway`. Two runs of Dijkstra solve this, one on the original graph from SA, one on the transposed graph from SA. Gateways are treated as sinks in both runs to enforce the policy. If equal-cost paths exist, all next hops are listed (e.g. `2,3`).
 
 ## Author
 
