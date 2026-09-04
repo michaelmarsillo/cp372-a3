@@ -2,8 +2,6 @@
 
 This is my implementation of a policy-enforced Link State routing algorithm for CP372. The program computes forwarding tables for all non-gateway routers in an autonomous system, where every path to a gateway must pass through a designated Security Agent (SA) router.
 
-![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
-
 ## How to Compile
 
 ```bash
